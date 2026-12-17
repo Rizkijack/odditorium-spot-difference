@@ -1,0 +1,6 @@
+out/
+node_modules/
+*.key
+keypair*.json
+wallet*.json
+credentials

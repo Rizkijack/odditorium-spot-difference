@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odditorium · Spot the Difference</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div id="brand">
+      <span id="brand-mark">◉</span>
+      <span id="brand-name">ODDITORIUM</span>
+      <span id="brand-sub">spot the difference</span>
+    </div>
+    <div id="level-pips" aria-hidden="true"></div>
+    <div id="clock">
+      <div id="clock-bar"><div id="clock-fill"></div></div>
+      <span id="clock-text">--</span>
+    </div>
+  </header>
+
+  <main id="board">
+    <section class="panel-wrap" id="panel-left">
+      <canvas id="canvas-left" width="600" height="430" aria-label="The original picture"></canvas>
+      <span class="panel-tag">ORIGINAL</span>
+    </section>
+    <section class="panel-wrap" id="panel-right">
+      <canvas id="canvas-right" width="600" height="430" aria-label="The picture with differences"></canvas>
+      <span class="panel-tag">FIND THE DIFFERENCES</span>
+    </section>
+  </main>
+
+  <footer id="bottombar">
+    <div id="counter">
+      <span id="counter-found">0 of 0 found</span>
+      <span id="counter-remaining">0 remaining</span>
+    </div>
+    <div id="found-chips" aria-hidden="true"></div>
+    <div id="controls">
+      <button id="hint-btn" type="button">Hint <span id="hint-cost">−10s</span></button>
+      <button id="restart-btn" type="button">Restart</button>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <div id="overlay" class="visible">
+    <div id="overlay-card">
+      <h1 id="overlay-title">ODDITORIUM</h1>
+      <p id="overlay-text">Two pictures. A few things are not where they should be.<br>Find every difference before the clock runs out.</p>
+      <button id="overlay-btn" type="button">Enter the cabinet</button>
+      <p id="overlay-foot">3 exhibits · 6, 8 and 10 differences · click either picture</p>
+    </div>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
